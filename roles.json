@@ -1,0 +1,1 @@
+[{"name":"ADMIN","permissions":[{"value":"ban_user"},{"value":"MODERATOR"}]},{"name":"MODERATOR","permissions":[{"value":"kick_user"}]}]
